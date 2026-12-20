@@ -13,6 +13,14 @@
 
 <br>
 
+<table>
+	<tr>
+		<td width="99999" align="center">Development of this project is entirely funded by the community. <b><a href="https://github.com/sponsors/cengiz-pz">Consider donating to support!</a></b></td>
+	</tr>
+</table>
+
+<br>
+
 ## <img src="https://raw.githubusercontent.com/godot-mobile-plugins/godot-connection-state/main/addon/src/main/icon.png" width="20"> Godot Connection State Plugin
 
 A Godot plugin that provides a unified GDScript interface for getting information on mobile device connections on **Android** and **iOS**.
@@ -201,7 +209,7 @@ This section documents the GDScript interface classes implemented and exposed by
 
 Developed by [Cengiz](https://github.com/cengiz-pz)
 
-Based on [Godot Mobile Plugin Template v7](https://github.com/godot-mobile-plugins/godot-plugin-template/tree/v7)
+Based on [Godot Mobile Plugin Template v9](https://github.com/godot-mobile-plugins/godot-plugin-template/tree/v9)
 
 Original repository: [Godot Connection State Plugin](https://github.com/godot-mobile-plugins/godot-connection-state)
 
