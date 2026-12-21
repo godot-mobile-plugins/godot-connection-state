@@ -71,13 +71,12 @@ func test_connection_types_match_native_values() -> void:
 
 
 func test_connection_info_reads_native_keys() -> void:
-	var __info: ConnectionInfo = ConnectionInfo.new(
-		{
-			"connection_type": ConnectionInfo.ConnectionType.WIFI,
-			"is_active": true,
-			"is_metered": true,
-		}
-	)
+	var __data: Dictionary = {
+		"connection_type": ConnectionInfo.ConnectionType.WIFI,
+		"is_active": true,
+		"is_metered": true,
+	}
+	var __info: ConnectionInfo = ConnectionInfo.new(__data)
 	assert_eq(__info.get_connection_type(), ConnectionInfo.ConnectionType.WIFI)
 	assert_true(__info.is_active(), "is_active must be read from the native data")
 	assert_true(__info.is_metered(), "is_metered must be read from the native data")
