@@ -1555,7 +1555,7 @@ Several workflows reference local composite actions under `.github/actions/` rat
 ./script/install.sh -t /path/to/your/project -z /path/to/ConnectionStatePlugin-*.zip
 
 # Example
-./script/install.sh -t ~/MyGame -z release/ConnectionStatePlugin-Multi-v1.2.1.zip
+./script/install.sh -t ~/MyGame -z release/ConnectionStatePlugin-Multi-v1.3.zip
 ```
 
 ---
